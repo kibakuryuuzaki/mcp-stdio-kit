@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "n8n": {
+      "command": "node",
+      "args": ["/path/to/mcp-stdio-kit/env_launcher.mjs", "python", "/path/to/mcp-stdio-kit/n8n_mcp.py"]
+    },
+    "my-remote-server": {
+      "command": "node",
+      "args": ["/path/to/mcp-stdio-kit/env_launcher.mjs", "node", "/path/to/mcp-stdio-kit/http_bridge.mjs"],
+      "env": {
+        "MCP_BRIDGE_URL": "https://example.com/mcp",
+        "MCP_BRIDGE_TOKEN_FROM": "REMOTE_MCP_TOKEN"
+      }
+    }
+  }
+}
